@@ -23,13 +23,15 @@
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
 #### 💼 Careerly
 A MERN-based career preparation platform with:
 - ATS Resume Analysis  
 - AI-powered Career Chat  
 - Mock Interview Practice  
-- Secure authentication & user workflows  
+- Secure authentication & user workflows
+
+- live link: https://careerly-frontend.onrender.com/
 
 📌 Built with a focus on real student problems and practical career preparation.
 
@@ -40,7 +42,10 @@ A real-life academic platform designed for students and teachers:
 - Semester-wise question paper management  
 - Teacher-only uploads with authentication  
 - PDF/Image uploads using Multer & Cloud storage  
-- Clean UI with server-side & client-side validation  
+- Clean UI with server-side & client-side validation
+
+- live link: https://question-bank-project.onrender.com/
+- Repo: https://github.com/Iqra-Jambharkar/question-bank-project
 
 ---
 
@@ -49,18 +54,23 @@ A vacation rental web application inspired by Airbnb:
 - Listing creation with images and maps  
 - Location-based maps using MapTiler & Leaflet  
 - User reviews, ratings, and authentication  
-- RESTful routing and MVC architecture  
+- RESTful routing and MVC architecture
+
+- Live link: https://wanderlust-project-uzjm.onrender.com/listings
+- Repo: https://github.com/Iqra-Jambharkar/wanderlust
 
 ---
 
 ### 📊 GitHub Stats
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Iqra-Jambharkar&show_icons=true&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Iqra-Jambharkar&show_icons=true&hide_border=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iqra-Jambharkar&layout=compact&theme=tokyonight" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iqra-Jambharkar&layout=compact&hide_border=true&theme=tokyonight" />
 </p>
+
 
 ---
 
